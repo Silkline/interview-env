@@ -1,0 +1,23 @@
+# Node
+node_modules/
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+# Java / Kotlin
+target/
+build/
+.gradle/
+.kotlin/
+!starters/kotlin/gradle/wrapper/gradle-wrapper.jar
+# C#
+bin/
+obj/
+# Rust
+starters/rust/target/
+# Ruby
+vendor/bundle/
+.bundle/
+# Editors / OS
+.idea/
+.DS_Store

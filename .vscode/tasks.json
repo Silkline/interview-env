@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "inputs": [
+    {
+      "id": "language",
+      "type": "pickString",
+      "description": "Which starter?",
+      "options": ["typescript", "python", "go", "java", "kotlin", "csharp", "rust", "ruby", "cpp"],
+      "default": "python"
+    }
+  ],
+  "tasks": [
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/test.sh ${input:language}",
+      "group": { "kind": "test", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

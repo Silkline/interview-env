@@ -1,0 +1,39 @@
+{
+  "name": "Silkline interview",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "lts" },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12",
+      "installTools": true,
+      "toolsToInstall": "uv"
+    },
+    "ghcr.io/devcontainers/features/go:1": { "version": "latest" },
+    "ghcr.io/devcontainers/features/java:1": { "version": "17" },
+    "ghcr.io/devcontainers/features/dotnet:2": { "version": "lts" },
+    "ghcr.io/devcontainers/features/rust:1": {},
+    "ghcr.io/devcontainers/features/ruby:1": { "version": "3.3" },
+    "ghcr.io/devcontainers-extra/features/pulumi:1": {}
+  },
+  // Heavy work goes here, not in postCreateCommand: prebuilds snapshot
+  // updateContentCommand, so new codespaces start with everything installed.
+  "updateContentCommand": "bash .devcontainer/warm.sh",
+
+  "customizations": {
+    "codespaces": { "openFiles": ["README.md"] },
+    "vscode": {
+      "settings": {
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 1000
+      },
+      // Light extensions install automatically. Heavier language packs are
+      // recommended so the first open stays fast; install one in a click.
+      "extensions": [
+        "ms-python.python",
+        "golang.go",
+        "vitest.explorer",
+        "ms-vsliveshare.vsliveshare"
+      ]
+    }
+  }
+}

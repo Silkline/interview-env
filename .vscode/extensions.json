@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "vscjava.vscode-java-pack",
+    "fwcd.kotlin",
+    "ms-dotnettools.csharp",
+    "rust-lang.rust-analyzer",
+    "Shopify.ruby-lsp",
+    "ms-vscode.cpptools"
+  ]
+}
