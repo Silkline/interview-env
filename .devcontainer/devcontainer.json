@@ -24,7 +24,16 @@
     "vscode": {
       "settings": {
         "files.autoSave": "afterDelay",
-        "files.autoSaveDelay": 1000
+        "files.autoSaveDelay": 1000,
+        // Live Share: the interviewer joins without approval and can run tasks,
+        // debug and CodeLens. Interview-only; see the warning in README.md.
+        "liveshare.anonymousGuestApproval": "accept",
+        "liveshare.guestApprovalRequired": false,
+        "liveshare.allowGuestTaskControl": true,
+        "liveshare.allowGuestDebugControl": true,
+        "liveshare.languages.allowGuestCommandControl": true,
+        "liveshare.notebooks.allowGuestExecuteCells": true,
+        "liveshare.autoShareTerminals": true
       },
       // Light extensions install automatically. Heavier language packs are
       // recommended so the first open stays fast; install one in a click.

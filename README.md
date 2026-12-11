@@ -2,6 +2,16 @@
 
 A ready-to-code workspace in your browser. Every language below is already installed, so there is nothing to set up.
 
+> [!WARNING]
+> **For short, supervised Silkline interviews only. Use it only in a GitHub Codespace, then delete the Codespace.**
+>
+> To keep the interview friction-free, this Codespace is set so that **anyone with your Live Share link can join
+> without your approval and run commands** in it. So:
+>
+> - Send the link only to your interviewer, and stop sharing when the interview ends.
+> - Don't add secrets or sign in to other services inside this Codespace.
+> - Don't copy these settings into your own projects.
+
 ## Start
 
 1. Open **https://codespaces.new/silkline/interview-env** and click **Create codespace**. You need a free GitHub account. Codespaces' free monthly allowance covers the interview.
@@ -29,7 +39,9 @@ Pulumi CLI is installed too.
 
 ## Share with your interviewer (if asked)
 
-Click **Live Share** in the status bar at the bottom, sign in with GitHub, and send your interviewer the link. Choose **read-only** if you only want them to watch.
+Click **Live Share** in the status bar at the bottom, sign in with GitHub, and send your interviewer the link. They join without you approving anything, and can run the **Run tests** task themselves.
+
+If your interviewer wants to type in your terminal, click **Make read/write** on the shared-terminal notification. Click **Stop** in the Live Share panel when the interview ends.
 
 ## Good to know
 
